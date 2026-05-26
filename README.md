@@ -1,11 +1,11 @@
-🩺 Diabetes Risk Factors Interactive Dashboard
-📌 Project Overview
+# 🩺 Diabetes Risk Factors Interactive Dashboard
+## 📌 Project Overview
 
 This project is an interactive data visualisation dashboard built using Streamlit and Plotly to explore the key factors influencing diabetes risk.
 
 Rather than presenting raw statistics, the dashboard transforms a complex healthcare dataset into an intuitive, story-driven experience. Users can explore how different lifestyle, demographic, healthcare, and medical factors contribute to diabetes risk in a structured and interactive way.
 
-🎯 Problem Statement
+## 🎯 Problem Statement
 
 Diabetes is a growing global health concern, including in developed countries like Singapore. While large volumes of health data exist, they are often:
 
@@ -15,7 +15,7 @@ Difficult to interpret holistically
 
 As a result, individuals and policymakers may struggle to understand what truly drives diabetes risk.
 
-🎯 Project Goal
+## 🎯 Project Goal
 
 The goal of this dashboard is to:
 
@@ -24,7 +24,7 @@ Translate complex data into clear visual insights
 Enable users to explore relationships interactively
 Support better awareness and decision-making around diabetes prevention
 
-🧠 Narrative Structure
+## 🧠 Narrative Structure
 
 The dashboard is structured as a progressive story, moving from least to most impactful risk factors:
 
@@ -36,7 +36,7 @@ Pre-Existing Health Conditions
 
 This progression helps users build understanding step-by-step before reaching deeper, more impactful insights.
 
-📊 Dataset
+## 📊 Dataset
 
 The dataset used is the CDC Diabetes Health Indicators Dataset, sourced from the UCI Machine Learning Repository.
 
@@ -50,7 +50,7 @@ Medical history and pre-existing conditions
 
 📎 Source: https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators
 
-🧪 Hypotheses
+## 🧪 Hypotheses
 
 Five hypotheses were derived from grouped variables:
 
@@ -62,7 +62,7 @@ H5: Pre-Existing Conditions → Diabetes Risk
 
 Each hypothesis is explored through multiple interactive visualisations.
 
-📊 Dashboard Features
+## 📊 Dashboard Features
 
 The dashboard includes:
 
