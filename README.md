@@ -92,18 +92,18 @@ Higher education levels are associated with healthier behaviours and lower risk
 Healthcare access alone does not fully prevent diabetes
 Self-rated health strongly correlates with actual diabetes prevalence
 Pre-existing conditions are the strongest indicator of diabetes risk
-👥 Team Members
+## 👥 Team Members
 Gizella
 Natthida
 Regina
 Salwa
 Yee Lin
-📈 Conclusion
+## 📈 Conclusion
 
 This dashboard demonstrates that diabetes is not caused by a single factor, but rather a combination of behavioural, social, and medical influences.
 
 By visualising these relationships in an interactive format, the project helps users better understand not just who is at risk — but why.
 
-📎 License
+## 📎 License
 
 This project is developed for academic purposes as part of ICT305 coursework.
